@@ -1,0 +1,4 @@
+Motor control strategy:
+- Use PWM for speed control
+- Adjust speed based on sensor difference
+- Apply threshold filtering to reduce noise
